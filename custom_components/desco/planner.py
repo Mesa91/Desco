@@ -122,13 +122,15 @@ REPARTI = [
                           "bieta", "carciof", "zucchin", "melanzan", "peperon", "pomodor", "cetriol", "rucola",
                           "limon", "aranc", "porri", "patat", "asparag", "spinacini", "fagiolin", "sedano", "fave fresc",
                           "cime di rapa", "catalogn", "funghi", "topinambur", "valerian", "mela", "ravanell",
-                          "puntarell", "avocado")),
+                          "puntarell", "avocado", "bietol", "castagn")),
     ("Pane", ("pane", "piadin")),
     ("Carne e pesce", ("pollo", "tacchino", "manzo", "macinat", "hamburger", "salmone", "straccetti",
-                          "orata", "vongole", "salsicc", "lonza", "maiale", "controfilett")),
+                          "orata", "vongole", "salsicc", "lonza", "maiale", "controfilett", "alici",
+                          "baccal")),
     ("Banco frigo", ("uova", "mozzarell", "ricotta", "feta", "parmigian", "grana", "scamorz", "stracchin", "yogurt",
                      "prosciutt", "bresaol", "speck", "tofu", "gnocchi", "mortadell", "fiocchi di latte",
-                     "halloumi", "pecorin", "latte", "pasta brise", "impasto per pizza")),
+                     "halloumi", "pecorin", "latte", "pasta brise", "impasto per pizza", "besciamell",
+                     "formaggio")),
     ("Surgelati", ("surgelat", "minestrone")),
 ]
 ORDINE_REPARTI = ["Frutta e verdura", "Pane", "Carne e pesce", "Banco frigo", "Surgelati", "Scaffale"]
@@ -139,7 +141,8 @@ def reparto_di(nome: str) -> str:
     n = normalizza(nome)
     if "surgelat" in n:
         return "Surgelati"
-    if any(k in n for k in ("passata", "pelati", "in scatola", "olive", "salsa", "lessat", "pangrattato")):
+    if any(k in n for k in ("passata", "pelati", "in scatola", "olive", "salsa", "lessat", "pangrattato",
+                               "in vasetto")):
         return "Scaffale"
     chiavi_di = dict(REPARTI)
     for rep in _PRIORITA:
@@ -255,7 +258,11 @@ class Pianificatore:
         self.settimana = settimana
         # verdure di stagione: si guarda il mercoledì della settimana
         self.mese = (settimana + timedelta(days=2)).month
-        self.storico = set(storico or [])
+        # storico: lista di id (settimana scorsa) oppure {id: moltiplicatore} per più settimane
+        if isinstance(storico, dict):
+            self.storico = dict(storico)
+        else:
+            self.storico = {c: 0.45 for c in (storico or [])}
         self.rng = rng or random.Random()
         self.base = filtro_base(lib, self.settings, self.mese)
         self.base_fuori_stagione = filtro_base(lib, self.settings, self.mese, rilassa_stagione=True)
@@ -334,7 +341,7 @@ class Pianificatore:
         if stagione and self.mese in stagione and self.settings.get("solo_stagione", True):
             peso *= 2.5
         if comp["id"] in self.storico:
-            peso *= 0.45
+            peso *= self.storico[comp["id"]]
         if comp["id"] in usati:
             peso *= 0.05
         # leggera preferenza per le cose più veloci

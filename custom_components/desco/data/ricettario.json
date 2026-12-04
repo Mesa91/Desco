@@ -1,5 +1,5 @@
 {
- "versione": 2,
+ "versione": 3,
  "nota": "Quantità per 1 porzione. asporto: freddo = buono anche freddo, caldo = da riscaldare (microonde), no = non adatto al trasporto. costo: 1 = €, 2 = €€, 3 = €€€. stagione: mesi in cui la verdura è di stagione (assente = tutto l'anno). dispensa: ingredienti che non vanno in lista spesa.",
  "componenti": [
   {
@@ -4245,6 +4245,1638 @@
    ],
    "prep": "Scalda la piadina e farciscila con tonno, insalata e pomodoro; chiudila nella carta forno.",
    "gruppo_carbo": "pane"
+  },
+  {
+   "id": "pasta_integrale",
+   "nome": "Pasta integrale",
+   "cat": "carboidrato",
+   "gruppo": "pasta",
+   "minuti": 12,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "pasta integrale",
+     "q": 80,
+     "u": "g"
+    }
+   ],
+   "prep": "Cuoci al dente e condiscila con olio o con la verdura del pasto."
+  },
+  {
+   "id": "orecchiette",
+   "nome": "Orecchiette",
+   "cat": "carboidrato",
+   "gruppo": "pasta",
+   "minuti": 14,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "orecchiette",
+     "q": 80,
+     "u": "g"
+    }
+   ],
+   "prep": "Cuocile al dente e saltale con la verdura del pasto (ottime con cime di rapa o broccoli)."
+  },
+  {
+   "id": "fregola",
+   "nome": "Fregola sarda",
+   "cat": "carboidrato",
+   "gruppo": "pasta",
+   "minuti": 12,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "fregola",
+     "q": 70,
+     "u": "g"
+    }
+   ],
+   "prep": "Cuocila 10-12 minuti in acqua salata, scola e condisci con olio. Buona anche tiepida.",
+   "anticipo": true
+  },
+  {
+   "id": "riso_integrale",
+   "nome": "Riso integrale",
+   "cat": "carboidrato",
+   "gruppo": "riso",
+   "minuti": 30,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "riso integrale",
+     "q": 70,
+     "u": "g"
+    }
+   ],
+   "prep": "Cuoci 25-30 minuti in acqua salata (o 15 se parboiled), scola e condisci con olio. Si conserva 3 giorni.",
+   "anticipo": true
+  },
+  {
+   "id": "riso_pilaf",
+   "nome": "Riso pilaf",
+   "cat": "carboidrato",
+   "gruppo": "riso",
+   "minuti": 20,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "riso basmati",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.25,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Tosta il riso con olio e cipolla tritata, copri con il doppio d'acqua salata, coperchio e fuoco basso 15 minuti.",
+   "anticipo": true
+  },
+  {
+   "id": "pane_segale",
+   "nome": "Pane di segale",
+   "cat": "carboidrato",
+   "gruppo": "pane",
+   "minuti": 1,
+   "costo": 2,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "pane di segale",
+     "q": 70,
+     "u": "g"
+    }
+   ],
+   "prep": "Un paio di fette, anche tostate."
+  },
+  {
+   "id": "focaccia",
+   "nome": "Focaccia",
+   "cat": "carboidrato",
+   "gruppo": "pane",
+   "minuti": 1,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "focaccia",
+     "q": 80,
+     "u": "g"
+    }
+   ],
+   "prep": "Una porzione di focaccia del forno, scaldata se vuoi."
+  },
+  {
+   "id": "grissini",
+   "nome": "Grissini e crackers integrali",
+   "cat": "carboidrato",
+   "gruppo": "pane",
+   "minuti": 1,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "crackers integrali",
+     "q": 50,
+     "u": "g"
+    }
+   ],
+   "prep": "Comodi da portare: un pacchetto a testa."
+  },
+  {
+   "id": "miglio",
+   "nome": "Miglio",
+   "cat": "carboidrato",
+   "gruppo": "cereali",
+   "minuti": 20,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "miglio",
+     "q": 70,
+     "u": "g"
+    }
+   ],
+   "prep": "Sciacqua il miglio, cuocilo con il doppio d'acqua salata per 15-18 minuti finché la assorbe tutta.",
+   "anticipo": true
+  },
+  {
+   "id": "patate_rosmarino",
+   "nome": "Patate in padella al rosmarino",
+   "cat": "carboidrato",
+   "gruppo": "patate",
+   "minuti": 25,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "patate",
+     "q": 200,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Patate a cubetti in padella antiaderente con olio, aglio e rosmarino, coperchio 10 minuti poi senza finché dorano."
+  },
+  {
+   "id": "castagne",
+   "nome": "Castagne arrosto",
+   "cat": "carboidrato",
+   "gruppo": "patate",
+   "minuti": 30,
+   "costo": 2,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "castagne",
+     "q": 150,
+     "u": "g"
+    }
+   ],
+   "prep": "Incidi le castagne e cuocile in forno a 220 °C per 25 minuti, poi avvolgile in un panno qualche minuto.",
+   "stagione": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "tonno_fagioli_rucola",
+   "nome": "Insalata di tonno, fagioli e rucola",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 5,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "fagioli borlotti lessati",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "rucola",
+     "q": 20,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Unisci tonno sgocciolato, borlotti e rucola; olio, sale e limone."
+  },
+  {
+   "id": "tonno_uova_sode",
+   "nome": "Tonno con uova sode e capperi",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 12,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "uova",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "capperi",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rassoda l'uovo 9 minuti, taglialo a spicchi e servi con il tonno sgocciolato, capperi e un filo d'olio.",
+   "anticipo": true
+  },
+  {
+   "id": "crocchette_tonno_patate",
+   "nome": "Crocchette di tonno e patate al forno",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 35,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "patate",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "pangrattato",
+     "q": 20,
+     "u": "g"
+    },
+    {
+     "nome": "parmigiano",
+     "q": 10,
+     "u": "g"
+    }
+   ],
+   "prep": "Lessa e schiaccia le patate, impasta con tonno e parmigiano, forma le crocchette, passale nel pangrattato e cuoci a 200 °C per 20 minuti.",
+   "anticipo": true
+  },
+  {
+   "id": "tonno_peperoni_forno",
+   "nome": "Tonno con peperoni arrosto",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 5,
+   "costo": 2,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "tonno all'olio",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "peperoni arrostiti in vasetto",
+     "q": 80,
+     "u": "g"
+    }
+   ],
+   "prep": "Sgocciola tonno e peperoni e condisci con origano e un filo d'olio."
+  },
+  {
+   "id": "baccala_pomodoro",
+   "nome": "Baccalà al pomodoro",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 25,
+   "costo": 3,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "baccalà ammollato",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "olive",
+     "dispensa": true
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola aglio in olio, aggiungi passata e olive, poi il baccalà a pezzi e cuoci coperto 15 minuti.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "alici_gratinate",
+   "nome": "Alici gratinate",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "alici fresche",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "pangrattato",
+     "q": 20,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Disponi le alici aperte in teglia, copri con pangrattato, prezzemolo e un filo d'olio, forno a 200 °C per 12 minuti."
+  },
+  {
+   "id": "bastoncini_merluzzo",
+   "nome": "Bastoncini di merluzzo al forno",
+   "cat": "proteina",
+   "gruppo": "pesce",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "bastoncini di merluzzo surgelati",
+     "q": 5,
+     "u": "pz"
+    }
+   ],
+   "prep": "Cuocili in forno a 220 °C per 12-15 minuti, girandoli a metà."
+  },
+  {
+   "id": "cotolette_pollo_forno",
+   "nome": "Cotolette di pollo al forno",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 25,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "petto di pollo",
+     "q": 130,
+     "u": "g"
+    },
+    {
+     "nome": "uova",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "pangrattato",
+     "q": 30,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Passa le fettine nell'uovo e nel pangrattato, disponile in teglia con un filo d'olio, forno a 200 °C per 18 minuti girandole.",
+   "anticipo": true
+  },
+  {
+   "id": "pollo_peperoni",
+   "nome": "Pollo con i peperoni",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 25,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "sovracosce di pollo disossate",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "peperoni",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola il pollo a pezzi, aggiungi i peperoni a falde e cuoci coperto 15 minuti.",
+   "stagione": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "spezzatino_tacchino",
+   "nome": "Spezzatino di tacchino con patate",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 35,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "fesa di tacchino a cubetti",
+     "q": 130,
+     "u": "g"
+    },
+    {
+     "nome": "patate",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.25,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola tacchino e cipolla, aggiungi le patate a cubetti e un bicchiere d'acqua, cuoci coperto 25 minuti finché si asciuga.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "involtini_tacchino",
+   "nome": "Involtini di tacchino e prosciutto",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "fesa di tacchino a fette",
+     "q": 130,
+     "u": "g"
+    },
+    {
+     "nome": "prosciutto cotto",
+     "q": 30,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Arrotola le fettine con il prosciutto, fermale con uno stecchino e cuocile in padella 12 minuti con un goccio di vino bianco."
+  },
+  {
+   "id": "arista_forno",
+   "nome": "Arista di maiale al forno",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 45,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "arista di maiale",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Condisci con rosmarino, aglio, sale e pepe e cuoci a 180 °C per 40 minuti. Affettata, dura 3 giorni.",
+   "anticipo": true
+  },
+  {
+   "id": "bistecca_maiale",
+   "nome": "Braciola di maiale ai ferri",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 12,
+   "costo": 1,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "braciola di maiale",
+     "q": 1,
+     "u": "pz"
+    }
+   ],
+   "prep": "Piastra ben calda, 4-5 minuti per lato; sale e rosmarino alla fine."
+  },
+  {
+   "id": "hamburger_pollo",
+   "nome": "Hamburger di pollo",
+   "cat": "proteina",
+   "gruppo": "carne_bianca",
+   "minuti": 12,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "hamburger di pollo",
+     "q": 1,
+     "u": "pz"
+    }
+   ],
+   "prep": "Cuocilo in padella antiaderente 5 minuti per lato."
+  },
+  {
+   "id": "spezzatino_manzo",
+   "nome": "Spezzatino di manzo",
+   "cat": "proteina",
+   "gruppo": "carne_rossa",
+   "minuti": 50,
+   "costo": 3,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "spezzatino di manzo",
+     "q": 130,
+     "u": "g"
+    },
+    {
+     "nome": "carote",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.25,
+     "u": "pz"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 60,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola carne e verdure, aggiungi passata e un bicchiere d'acqua e cuoci coperto a fuoco basso 45 minuti. Si fa la domenica.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "uova_pomodoro",
+   "nome": "Uova in purgatorio",
+   "cat": "proteina",
+   "gruppo": "uova",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "uova",
+     "q": 2,
+     "u": "pz"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 120,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Scalda la passata con olio e aglio 5 minuti, rompi dentro le uova, copri e cuoci 5-6 minuti."
+  },
+  {
+   "id": "frittata_patate_cipolle",
+   "nome": "Frittata di patate e cipolle",
+   "cat": "proteina",
+   "gruppo": "uova",
+   "minuti": 25,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "uova",
+     "q": 2,
+     "u": "pz"
+    },
+    {
+     "nome": "patate",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola patate a fettine sottili e cipolla 12 minuti, versa le uova sbattute e cuoci coperto, poi gira.",
+   "anticipo": true
+  },
+  {
+   "id": "feta_forno",
+   "nome": "Feta al forno con pomodorini",
+   "cat": "proteina",
+   "gruppo": "latticini",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "feta",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "pomodorini",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Feta in una pirofilina con pomodorini, origano e olio, forno a 200 °C per 15 minuti."
+  },
+  {
+   "id": "ceci_paprika",
+   "nome": "Ceci croccanti alla paprika",
+   "cat": "proteina",
+   "gruppo": "legumi",
+   "minuti": 25,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "ceci lessati",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Asciuga i ceci, condiscili con olio, sale e paprika e cuocili a 200 °C per 20 minuti finché sono croccanti.",
+   "anticipo": true
+  },
+  {
+   "id": "fagioli_uccelletto",
+   "nome": "Fagioli all'uccelletto",
+   "cat": "proteina",
+   "gruppo": "legumi",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "fagioli cannellini lessati",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Soffriggi aglio e salvia, aggiungi passata e fagioli e cuoci 10 minuti finché il sugo si stringe.",
+   "anticipo": true
+  },
+  {
+   "id": "lenticchie_curry_secche",
+   "nome": "Lenticchie rosse speziate",
+   "cat": "proteina",
+   "gruppo": "legumi",
+   "minuti": 20,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "lenticchie rosse decorticate",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.25,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Soffriggi la cipolla con curcuma e cumino, aggiungi le lenticchie e acqua appena a coprire, cuoci 15 minuti finché sono asciutte e cremose.",
+   "anticipo": true
+  },
+  {
+   "id": "piselli_prosciutto",
+   "nome": "Piselli con prosciutto cotto",
+   "cat": "proteina",
+   "gruppo": "legumi",
+   "minuti": 12,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "piselli surgelati",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "prosciutto cotto a cubetti",
+     "q": 40,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Cuoci i piselli in padella con olio, cipolla e un dito d'acqua 8 minuti, poi aggiungi il prosciutto."
+  },
+  {
+   "id": "broccoli_aglio",
+   "nome": "Broccoli ripassati",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "broccoli",
+     "q": 250,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Sbollenta le cimette 4 minuti e ripassale in padella con olio, aglio e peperoncino.",
+   "stagione": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "cavolini_bruxelles",
+   "nome": "Cavolini di Bruxelles in padella",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "cavolini di Bruxelles",
+     "q": 200,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Lessa i cavolini 8 minuti, tagliali a metà e falli dorare in padella con olio.",
+   "stagione": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ]
+  },
+  {
+   "id": "finocchi_gratinati",
+   "nome": "Finocchi gratinati",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 30,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "finocchi",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "parmigiano",
+     "q": 10,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Finocchi a spicchi sbollentati 5 minuti, in teglia con parmigiano e olio, forno a 200 °C per 20 minuti.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "bietole_padella",
+   "nome": "Bietole in padella",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "bietole",
+     "q": 250,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Lessa le bietole 5 minuti, strizzale e saltale con olio e aglio.",
+   "stagione": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "spinaci_burro",
+   "nome": "Spinaci saltati",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 8,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "spinaci surgelati",
+     "q": 200,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Saltali in padella con olio e aglio finché l'acqua evapora; un pizzico di sale."
+  },
+  {
+   "id": "radicchio_piastra",
+   "nome": "Radicchio alla piastra",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 10,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "radicchio",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Radicchio a spicchi sulla piastra 3 minuti per lato, poi olio, sale e un goccio di aceto balsamico.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "misto_verdure_forno",
+   "nome": "Verdure miste al forno",
+   "cat": "verdura",
+   "gruppo": "cotta",
+   "minuti": 30,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "carote",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "patate",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "cipolla",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Verdure a pezzi in teglia con olio, sale e rosmarino, forno a 200 °C per 25 minuti.",
+   "anticipo": true
+  },
+  {
+   "id": "insalata_arance_finocchi",
+   "nome": "Finocchi, arance e olive",
+   "cat": "verdura",
+   "gruppo": "cruda",
+   "minuti": 8,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "finocchi",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "arance",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "olive",
+     "dispensa": true
+    }
+   ],
+   "prep": "Finocchio a fettine sottili, arancia a spicchi, olive, olio e sale.",
+   "stagione": [
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "insalata_carote_mele",
+   "nome": "Carote e mele grattugiate",
+   "cat": "verdura",
+   "gruppo": "cruda",
+   "minuti": 8,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "carote",
+     "q": 2,
+     "u": "pz"
+    },
+    {
+     "nome": "mela",
+     "q": 0.5,
+     "u": "pz"
+    }
+   ],
+   "prep": "Grattugia carote e mela, condisci con limone, olio e sale."
+  },
+  {
+   "id": "radicchio_crudo",
+   "nome": "Insalata di radicchio e noci",
+   "cat": "verdura",
+   "gruppo": "cruda",
+   "minuti": 5,
+   "costo": 2,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "radicchio",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "noci",
+     "q": 15,
+     "u": "g"
+    }
+   ],
+   "prep": "Radicchio a listarelle con noci, olio, sale e aceto balsamico.",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "u_pasta_broccoli_salsiccia",
+   "nome": "Orecchiette broccoli e salsiccia",
+   "cat": "unico",
+   "gruppo": "carne_rossa",
+   "minuti": 25,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "orecchiette",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "broccoli",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "salsiccia",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Rosola la salsiccia sbriciolata, cuoci le orecchiette con i broccoli e saltale insieme in padella.",
+   "gruppo_carbo": "pasta",
+   "stagione": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "u_risotto_funghi",
+   "nome": "Risotto ai funghi",
+   "cat": "unico",
+   "gruppo": "latticini",
+   "minuti": 30,
+   "costo": 2,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "riso carnaroli",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "funghi champignon",
+     "q": 150,
+     "u": "g"
+    },
+    {
+     "nome": "parmigiano",
+     "q": 20,
+     "u": "g"
+    }
+   ],
+   "prep": "Salta i funghi con aglio, tosta il riso, aggiungi brodo un po' alla volta per 16 minuti e unisci i funghi; manteca con parmigiano.",
+   "gruppo_carbo": "riso",
+   "stagione": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "u_pasta_ceci_rosmarino",
+   "nome": "Pasta con ceci e rosmarino al forno",
+   "cat": "unico",
+   "gruppo": "legumi",
+   "minuti": 30,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "pasta di semola",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "ceci lessati",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "parmigiano",
+     "q": 10,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Condisci la pasta al dente con ceci saltati con rosmarino, versa in pirofila, parmigiano sopra e 10 minuti di forno a 200 °C.",
+   "gruppo_carbo": "pasta",
+   "anticipo": true
+  },
+  {
+   "id": "u_riso_tonno_piselli",
+   "nome": "Riso con tonno e piselli",
+   "cat": "unico",
+   "gruppo": "pesce",
+   "minuti": 20,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "riso basmati",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "piselli surgelati",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Cuoci i piselli in padella con olio e cipolla, unisci il tonno e il riso cotto.",
+   "gruppo_carbo": "riso",
+   "anticipo": true
+  },
+  {
+   "id": "u_pasta_tonno_olive",
+   "nome": "Pasta tonno, olive e capperi",
+   "cat": "unico",
+   "gruppo": "pesce",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "pasta di semola",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "tonno all'olio",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "olive",
+     "dispensa": true
+    },
+    {
+     "nome": "capperi",
+     "dispensa": true
+    }
+   ],
+   "prep": "Condisci la pasta al dente con tonno, olive, capperi, prezzemolo e olio. Ottima anche fredda.",
+   "gruppo_carbo": "pasta",
+   "anticipo": true
+  },
+  {
+   "id": "u_cous_tonno_verdure",
+   "nome": "Couscous con tonno e verdure",
+   "cat": "unico",
+   "gruppo": "pesce",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "couscous",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "carote",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "zucchine",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Idrata il couscous, salta carote e zucchine a cubetti 5 minuti e unisci tutto con il tonno.",
+   "gruppo_carbo": "cereali",
+   "anticipo": true
+  },
+  {
+   "id": "u_insalata_patate_tonno",
+   "nome": "Insalata di patate, tonno e fagiolini",
+   "cat": "unico",
+   "gruppo": "pesce",
+   "minuti": 25,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "patate",
+     "q": 200,
+     "u": "g"
+    },
+    {
+     "nome": "tonno al naturale",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "fagiolini surgelati",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Lessa patate e fagiolini, raffredda e condisci con il tonno, olio, sale e prezzemolo.",
+   "gruppo_carbo": "patate",
+   "anticipo": true
+  },
+  {
+   "id": "u_pasta_pollo_zucchine",
+   "nome": "Pasta con pollo e zucchine",
+   "cat": "unico",
+   "gruppo": "carne_bianca",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "pasta di semola",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "petto di pollo",
+     "q": 90,
+     "u": "g"
+    },
+    {
+     "nome": "zucchine",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Salta pollo a cubetti e zucchine in padella, poi la pasta al dente.",
+   "gruppo_carbo": "pasta",
+   "stagione": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "anticipo": true
+  },
+  {
+   "id": "u_polenta_salsiccia",
+   "nome": "Polenta e salsiccia",
+   "cat": "unico",
+   "gruppo": "carne_rossa",
+   "minuti": 15,
+   "costo": 1,
+   "asporto": "no",
+   "ingredienti": [
+    {
+     "nome": "polenta istantanea",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "salsiccia",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 60,
+     "u": "g"
+    }
+   ],
+   "prep": "Cuoci la salsiccia sbriciolata nella passata 10 minuti; prepara la polenta istantanea e servi insieme.",
+   "gruppo_carbo": "cereali",
+   "stagione": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "u_lasagne_verdure",
+   "nome": "Lasagne alle verdure",
+   "cat": "unico",
+   "gruppo": "latticini",
+   "minuti": 50,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "sfoglie per lasagne",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "zucchine",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "besciamella",
+     "q": 80,
+     "u": "ml"
+    },
+    {
+     "nome": "mozzarella",
+     "q": 0.5,
+     "u": "pz"
+    }
+   ],
+   "prep": "Alterna sfoglie, verdure saltate, besciamella e mozzarella; forno a 200 °C per 30 minuti. Si fa la domenica.",
+   "gruppo_carbo": "pasta",
+   "anticipo": true
+  },
+  {
+   "id": "u_gnocchi_sorrentina",
+   "nome": "Gnocchi alla sorrentina",
+   "cat": "unico",
+   "gruppo": "latticini",
+   "minuti": 20,
+   "costo": 2,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "gnocchi di patate",
+     "q": 250,
+     "u": "g"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "mozzarella",
+     "q": 0.5,
+     "u": "pz"
+    }
+   ],
+   "prep": "Cuoci gli gnocchi, condiscili con la passata cotta 5 minuti e la mozzarella a cubetti, 5 minuti di forno a 220 °C.",
+   "gruppo_carbo": "patate"
+  },
+  {
+   "id": "u_toast_prosciutto",
+   "nome": "Toast prosciutto e formaggio con insalata",
+   "cat": "unico",
+   "gruppo": "salumi",
+   "minuti": 10,
+   "costo": 1,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "pane in cassetta",
+     "q": 3,
+     "u": "pz"
+    },
+    {
+     "nome": "prosciutto cotto",
+     "q": 40,
+     "u": "g"
+    },
+    {
+     "nome": "formaggio a fette",
+     "q": 2,
+     "u": "pz"
+    },
+    {
+     "nome": "insalata",
+     "q": 50,
+     "u": "g"
+    }
+   ],
+   "prep": "Prepara i toast in padella o tostiera 3 minuti per lato; insalata a parte.",
+   "gruppo_carbo": "pane"
+  },
+  {
+   "id": "u_burrito_fagioli",
+   "nome": "Burrito di fagioli e riso",
+   "cat": "unico",
+   "gruppo": "legumi",
+   "minuti": 20,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "tortillas",
+     "q": 1,
+     "u": "pz"
+    },
+    {
+     "nome": "fagioli rossi lessati",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "riso basmati",
+     "q": 40,
+     "u": "g"
+    },
+    {
+     "nome": "formaggio a fette",
+     "q": 1,
+     "u": "pz"
+    }
+   ],
+   "prep": "Riempi la tortilla con riso cotto, fagioli schiacciati con paprika e formaggio, arrotola e scalda in padella 2 minuti per lato.",
+   "gruppo_carbo": "pane",
+   "anticipo": true
+  },
+  {
+   "id": "u_insalata_orzo_ceci",
+   "nome": "Insalata di orzo, ceci e feta",
+   "cat": "unico",
+   "gruppo": "legumi",
+   "minuti": 25,
+   "costo": 2,
+   "asporto": "freddo",
+   "ingredienti": [
+    {
+     "nome": "orzo perlato",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "ceci lessati",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "feta",
+     "q": 40,
+     "u": "g"
+    },
+    {
+     "nome": "pomodorini",
+     "q": 80,
+     "u": "g"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Cuoci e raffredda l'orzo, unisci ceci, feta a cubetti e pomodorini; olio e origano.",
+   "gruppo_carbo": "cereali",
+   "anticipo": true
+  },
+  {
+   "id": "u_pasta_lenticchie_asciutta",
+   "nome": "Pasta con ragù di lenticchie",
+   "cat": "unico",
+   "gruppo": "legumi",
+   "minuti": 25,
+   "costo": 1,
+   "asporto": "caldo",
+   "ingredienti": [
+    {
+     "nome": "pasta di semola",
+     "q": 70,
+     "u": "g"
+    },
+    {
+     "nome": "lenticchie lessate",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "passata di pomodoro",
+     "q": 100,
+     "u": "g"
+    },
+    {
+     "nome": "carote",
+     "q": 0.5,
+     "u": "pz"
+    },
+    {
+     "nome": "olio extravergine",
+     "dispensa": true
+    }
+   ],
+   "prep": "Soffriggi carota e cipolla, aggiungi lenticchie e passata e cuoci 12 minuti finché è un ragù denso; condisci la pasta.",
+   "gruppo_carbo": "pasta",
+   "anticipo": true
   }
  ]
 }

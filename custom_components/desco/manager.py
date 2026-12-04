@@ -238,7 +238,7 @@ class DescoManager:
         nuova_settimana = not precedente or precedente.get("settimana") != lun.isoformat()
         richiesti = [d for d in self.data["desideri"] if d["id"] in self.lib]
         pasti, avvisi = await self.hass.async_add_executor_job(
-            partial(planner.genera_settimana, self.lib, self.settings, lun, self.data["storico"], bloccati,
+            partial(planner.genera_settimana, self.lib, self.settings, lun, self._storico(lun), bloccati,
                     richiesti=richiesti)
         )
         self.data["piano"] = {
@@ -251,6 +251,22 @@ class DescoManager:
         await self._salva(piano_cambiato=True)
         if nuova_settimana:
             await self.pulisci_spesa()
+
+    def _storico(self, lun: date) -> dict[str, float]:
+        """Quanto penalizzare i piatti già mangiati: molto se della settimana scorsa, meno andando indietro.
+        Così in un mese le cose non si ripetono."""
+        pesi = (0.25, 0.5, 0.75)
+        prima = sorted((w for w in self.data.get("archivio", []) if w["settimana"] < lun.isoformat()),
+                       key=lambda w: w["settimana"], reverse=True)[:len(pesi)]
+        out: dict[str, float] = {}
+        for peso, w in zip(pesi, prima):
+            for p in w.get("pasti", []):
+                for c in p.get("componenti", []):
+                    if c:
+                        out[c] = min(out.get(c, 1.0), peso) * (0.85 if c in out else 1.0)
+        if not prima:
+            out = {c: 0.45 for c in self.data.get("storico", [])}
+        return out
 
     def _settimana_di_lavoro(self, oggi: date) -> date:
         """La settimana su cui si lavora: quella predefinita, o quella del menu se è già più avanti
@@ -271,14 +287,14 @@ class DescoManager:
         self._richiedi_piano(idx)
         self._foto()
         self.data["piano"]["pasti"] = planner.rigenera_pasto(
-            self.lib, self.settings, self._settimana(), self._pasti(), idx, self.data["storico"])
+            self.lib, self.settings, self._settimana(), self._pasti(), idx, self._storico(self._settimana()))
         await self._salva(piano_cambiato=True)
 
     async def rigenera_componente(self, idx: int, pos: int) -> None:
         self._richiedi_piano(idx)
         self._foto()
         self.data["piano"]["pasti"] = planner.rigenera_componente(
-            self.lib, self.settings, self._settimana(), self._pasti(), idx, pos, self.data["storico"])
+            self.lib, self.settings, self._settimana(), self._pasti(), idx, pos, self._storico(self._settimana()))
         await self._salva(piano_cambiato=True)
 
     async def imposta_componente(self, idx: int, pos: int, comp_id: str) -> None:
@@ -810,7 +826,7 @@ class DescoManager:
         try:
             pasti, avviso = planner.inserisci_piatto(
                 self.lib, self.settings, date.fromisoformat(piano["settimana"]), piano["pasti"],
-                comp_id, tipo, self.data["storico"])
+                comp_id, tipo, self._storico(date.fromisoformat(piano["settimana"])))
         except ValueError as err:
             raise HomeAssistantError(str(err)) from err
         if pasti != piano["pasti"]:
