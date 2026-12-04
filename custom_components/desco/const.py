@@ -1,6 +1,6 @@
 """Costanti di Desco."""
 DOMAIN = "desco"
-VERSION = "1.0.26"
+VERSION = "1.0.27"
 NAME = "Desco"
 
 STORAGE_KEY = "desco.data"

@@ -235,6 +235,7 @@ class DescoManager:
         elif precedente:
             self.data["storico"] = [c for p in precedente["pasti"] for c in p.get("componenti", []) if c]
             self._archivia(precedente)
+        nuova_settimana = not precedente or precedente.get("settimana") != lun.isoformat()
         richiesti = [d for d in self.data["desideri"] if d["id"] in self.lib]
         pasti, avvisi = await self.hass.async_add_executor_job(
             partial(planner.genera_settimana, self.lib, self.settings, lun, self.data["storico"], bloccati,
@@ -248,6 +249,8 @@ class DescoManager:
             "stato": "proposta",  # diventa «approvato» quando la famiglia dà l'ok
         }
         await self._salva(piano_cambiato=True)
+        if nuova_settimana:
+            await self.pulisci_spesa()
 
     def _settimana_di_lavoro(self, oggi: date) -> date:
         """La settimana su cui si lavora: quella predefinita, o quella del menu se è già più avanti
@@ -699,6 +702,29 @@ class DescoManager:
             self.data["piano"]["spesa_da_aggiornare"] = False
         await self._salva()
         return {"aggiunte": aggiunte, "rimosse": len(vecchie), "totale": len(voci), "entity": entity}
+
+    async def pulisci_spesa(self) -> int:
+        """Nuova settimana: toglie dalla lista le voci messe da Desco la volta prima, spuntate o no.
+        Le voci aggiunte a mano restano."""
+        inviate = set(self.data.get("spesa_inviata") or [])
+        entity = self.todo_entity
+        if not inviate or self.hass.states.get(entity) is None:
+            return 0
+        try:
+            resp = await self.hass.services.async_call(
+                "todo", "get_items", {"status": ["needs_action", "completed"]},
+                target={"entity_id": entity}, blocking=True, return_response=True)
+            items = (resp or {}).get(entity, {}).get("items", [])
+            da_togliere = [i.get("uid") or i.get("summary") for i in items if i.get("summary") in inviate]
+            if da_togliere:
+                await self.hass.services.async_call(
+                    "todo", "remove_item", {"item": da_togliere}, target={"entity_id": entity}, blocking=True)
+        except Exception as err:  # noqa: BLE001 - la lista potrebbe non supportarlo
+            _LOGGER.warning("Pulizia della lista della spesa non riuscita: %s", err)
+            return 0
+        self.data["spesa_inviata"] = []
+        await self._salva()
+        return len(da_togliere)
 
     # ------------------------------------------------------------------ menu automatico e approvazione
 
