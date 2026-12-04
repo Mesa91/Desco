@@ -502,7 +502,7 @@ class DescoPanel extends HTMLElement {
     const perGiorno = {};
     p.pasti.forEach((m) => { (perGiorno[m.giorno] ||= []).push(m); });
     const giorni = Object.keys(perGiorno).map(Number).sort();
-    const prossima = pred !== lun;
+    const prossima = pred > lun;  // solo in avanti: mai tornare a una settimana già passata
     const settimana = `${fmtData(lun, { day: "numeric" })} – ${fmtData(ven, { day: "numeric", month: "short" })}`;
     return `
       ${this._chipsStato(settimana)}

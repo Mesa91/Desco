@@ -156,7 +156,7 @@ class DescoManager:
         return {
             "settings": self.settings,
             "piano": {**piano, "pasti": pasti_info} if piano else None,
-            "settimana_predefinita": planner.settimana_predefinita(oggi).isoformat(),
+            "settimana_predefinita": self._settimana_di_lavoro(oggi).isoformat(),
             "oggi": oggi.isoformat(),
             "ricettario": sorted(self.lib.values(), key=lambda c: (ORDINE_CAT.get(c["cat"], 9), planner.normalizza(c["nome"])))
             if "ricettario" in con else None,
@@ -214,7 +214,7 @@ class DescoManager:
     async def genera(self, settimana: str | None = None) -> None:
         oggi = dt_util.now().date()
         if settimana in (None, "", "auto"):
-            lun = planner.settimana_predefinita(oggi)
+            lun = self._settimana_di_lavoro(oggi)
         elif settimana == "corrente":
             lun = planner.lunedi_di(oggi)
         elif settimana == "prossima":
@@ -222,6 +222,11 @@ class DescoManager:
         else:
             lun = planner.lunedi_di(date.fromisoformat(settimana))
         precedente = self.data.get("piano")
+        if precedente and precedente.get("settimana", "") > lun.isoformat():
+            # mai buttare nello storico un menu di una settimana che deve ancora arrivare
+            raise HomeAssistantError(
+                f"C'è già il menu della settimana del {date.fromisoformat(precedente['settimana']):%d/%m}: "
+                "rigeneralo da lì invece di tornare indietro")
         self._foto()
         bloccati = []
         if precedente and precedente.get("settimana") == lun.isoformat():
@@ -243,6 +248,15 @@ class DescoManager:
             "stato": "proposta",  # diventa «approvato» quando la famiglia dà l'ok
         }
         await self._salva(piano_cambiato=True)
+
+    def _settimana_di_lavoro(self, oggi: date) -> date:
+        """La settimana su cui si lavora: quella predefinita, o quella del menu se è già più avanti
+        (es. il venerdì sera, quando è arrivato il menu della prossima settimana)."""
+        pred = planner.settimana_predefinita(oggi)
+        piano = self.data.get("piano")
+        if piano and piano.get("settimana", "") > pred.isoformat():
+            return date.fromisoformat(piano["settimana"])
+        return pred
 
     def _richiedi_piano(self, idx: int) -> None:
         if not self.data.get("piano"):
@@ -330,7 +344,7 @@ class DescoManager:
         vecchia = next((w for w in self.data["archivio"] if w["settimana"] == settimana_archivio), None)
         if not vecchia:
             raise HomeAssistantError("Settimana non trovata nello storico")
-        lun = planner.settimana_predefinita(dt_util.now().date())
+        lun = self._settimana_di_lavoro(dt_util.now().date())
         self._foto()
         attuale = self.data.get("piano")
         if attuale and attuale.get("settimana") != lun.isoformat():
